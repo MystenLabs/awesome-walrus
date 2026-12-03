@@ -71,6 +71,8 @@ Walrus is the next generation of data storage. It is secure, efficient, and dece
 - [Walrus Sites GA](https://github.com/zktx-io/walrus-sites-ga) - GitHub Action workflow that extends the [official Walrus Sites pipeline](https://docs.wal.app/walrus-sites/ci-cd.html) with provenance support, adding build, verification, and deployment steps.
   - [Marketplace](https://github.com/marketplace/actions/walrus-sites-ga)
   - [Example](https://github.com/zktx-io/walrus-sites-ga-example)
+- [Starport](https://starport.wal.app) - Agent-readable commerce storefront deployed on Walrus Sites. Agents discover the catalog over MCP; the buyer signs the Sui testnet transaction. (Testnet preview.)
+  - [Documentation](https://starport.wal.app/agents) - [Agent card](https://starport.wal.app/.well-known/agent-card.json)
 
 ## Operator Tooling
 
